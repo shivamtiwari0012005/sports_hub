@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sports_hub/static/css/main.4fc02a2f.css",
+    "main.js": "/sports_hub/static/js/main.61fd4b71.js",
+    "index.html": "/sports_hub/index.html",
+    "main.4fc02a2f.css.map": "/sports_hub/static/css/main.4fc02a2f.css.map",
+    "main.61fd4b71.js.map": "/sports_hub/static/js/main.61fd4b71.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4fc02a2f.css",
+    "static/js/main.61fd4b71.js"
+  ]
+}
